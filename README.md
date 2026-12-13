@@ -22,23 +22,24 @@ Users can enter health-related parameters and explore model-generated prediction
 | Category | Technologies |
 |---|---|
 | Programming | Python |
-| Frontend / Interface | Streamlit |
+| Interface | Streamlit |
 | Machine Learning | TensorFlow, Scikit-learn |
 | Data Processing | NumPy, Pandas |
 | Explainable AI | LIME |
 | Visualization | Matplotlib |
-| Model Storage | H5, SAV, PKL |
 
 ## Project Structure
 
 ```text
 multi_disease_project/
-│
 ├── app.py
 ├── requirements.txt
-│
+├── README.md
+├── train_diabatese.py
+├── train_heart.py
 ├── datasets/
-│
+│   ├── diabetes.csv
+│   └── new_heart.csv
 └── models/
     ├── diabetes_ann.h5
     ├── diabetes_scaler.sav
@@ -46,20 +47,18 @@ multi_disease_project/
     └── heart_scaler.sav
 ```
 
-*Additional model and dataset files may also be present in the project.*
-
 ## Installation & Setup
 
 1. Clone the repository:
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
+git clone https://github.com/AnshuAwasthi123/Multi-Disease-Prediction-System.git
 ```
 
 2. Navigate to the project directory:
 
 ```bash
-cd multi_disease_project
+cd Multi-Disease-Prediction-System
 ```
 
 3. Install dependencies:
@@ -82,13 +81,13 @@ streamlit run app.py
 - Exploring Explainable AI with LIME.
 - Building interactive applications using Streamlit.
 
-## Important Disclaimer
+## Disclaimer
 
-This project is developed for educational and demonstration purposes only. Its predictions are not medical diagnoses and must not be used as a substitute for professional medical advice.
+This project is developed for educational and demonstration purposes only. Its predictions are not medical diagnoses and must not replace professional medical advice.
 
 ## Author
 
 **Anshu Awasthi**  
-B.Tech — Information Technology
+B.Tech – Information Technology
 
 GitHub: [AnshuAwasthi123](https://github.com/AnshuAwasthi123)
